@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insurance Fraud Detection</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+    <h2>Insurance Fraud Prediction</h2>
+    <form action="/predict" method="post">
+        <label>Policy Type:</label>
+        <input type="text" name="policy_type" required><br>
+
+        <label>Claim Amount:</label>
+        <input type="number" name="claim_amount" required><br>
+
+        <label>Age:</label>
+        <input type="number" name="age" required><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if result %}
+    <h3>Prediction: {{ result }}</h3>
+    {% endif %}
+</body>
+</html>
